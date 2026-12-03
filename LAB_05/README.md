@@ -42,15 +42,14 @@ Se comparan dos etapas con el `TL084N`:
 | Protoboard y cables | 2 | (2) Protoboard estándar, (1) cable USB de datos y cables *jumper* Dupont / cocodrilo |
 
 ---
-
 ## 4. Evidencias en video (sin histéresis vs. con histéresis)
 
-Dado que cada grabación supera los 2 minutos, los registros completos se enlazan externamente para evitar archivos pesados en el repositorio:
+Dado que cada grabación supera los 2 minutos, los registros se enlazan en YouTube Shorts para evitar archivos pesados en el repositorio:
 
-- **Sin histéresis (Etapa B):** [Ver video sin histéresis en Google Photos](https://photos.google.com/photo/AF1QipNhXmX9cuZt9UMQL5XBaXOGMkwzwAe8NuF2N3L8)
-- **Con histéresis (Etapa C):** [Ver video con histéresis en Google Photos](https://photos.google.com/photo/AF1QipODUX6ObmrnYzspfLrtxO4q4bTtqK8P5dfYFdJr)
+- **Sin histéresis (Etapa B):** [Ver video sin histéresis en YouTube Shorts](https://youtube.com/shorts/JqdNlR6Tk2s?si=s2IA8v5U77G8JmU0)
+- **Con histéresis (Etapa C):** [Ver video con histéresis en YouTube Shorts](https://youtube.com/shorts/kxp9U9DpbDA?si=kyjyasR5GmlaL-bY)
 
----
+------
 
 ## 5. Referencias
 
