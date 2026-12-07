@@ -68,7 +68,10 @@ Debido a un inconveniente en el osciloscopio durante la primera sesión de labor
 
 <img width="4080" height="1884" alt="20261201_160825" src="https://github.com/user-attachments/assets/894f3c60-36dc-4f7d-bfff-d3ccfa41b737" />
 
-- **Etapa C — Estado activo y resto de fotografías/capturas:** [Ver álbum completo en Google Photos](https://photos.app.goo.gl/SvsJK4euE6xguT8f6)
+- **Etapa C — Estado activo y resto de fotografías/capturas:**
+  
+<img width="4080" height="1884" alt="20261201_162052" src="https://github.com/user-attachments/assets/b7d33240-a128-4d3e-80b8-147a394824aa" />
+[Ver álbum completo en Google Photos](https://photos.app.goo.gl/SvsJK4euE6xguT8f6)
 
 ### Evidencias en video (sin histéresis vs. con histéresis)
 
